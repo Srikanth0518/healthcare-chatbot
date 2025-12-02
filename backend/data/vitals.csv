@@ -1,0 +1,11 @@
+vital_type,normal_range_min,normal_range_max,unit,category
+blood_pressure,90,140,mmHg,cardiovascular
+heart_rate,60,100,bpm,cardiovascular
+temperature,36.1,37.2,°C,general
+weight,50,100,kg,general
+glucose,70,100,mg/dL,metabolic
+oxygen_saturation,95,100,%,respiratory
+respiratory_rate,12,20,breaths/min,respiratory
+cholesterol,0,200,mg/dL,metabolic
+bmi,18.5,24.9,kg/m²,general
+blood_sugar_fasting,70,100,mg/dL,metabolic

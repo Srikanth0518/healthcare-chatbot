@@ -1,0 +1,18 @@
+[
+  {
+    "timestamp": "2025-09-23T15:26:26.032702",
+    "user_id": "unknown",
+    "action": "login_failed",
+    "resource": "auth",
+    "details": "Failed login attempt for srikanth",
+    "ip_address": null
+  },
+  {
+    "timestamp": "2025-09-23T15:28:26.226471",
+    "user_id": "staff_001",
+    "action": "login_success",
+    "resource": "auth",
+    "details": "Successful login for staff",
+    "ip_address": null
+  }
+]

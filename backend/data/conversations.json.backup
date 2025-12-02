@@ -1,0 +1,638 @@
+{
+  "conversations": {
+    "test_conv_123": [
+      {
+        "role": "user",
+        "content": "Hello, this is a test message",
+        "timestamp": "2025-10-16T10:52:20.808947",
+        "chat_type": "general",
+        "file_id": null
+      }
+    ],
+    "voice_user_20251016_105810": [
+      {
+        "role": "user",
+        "content": "Hello, how are you doing today?",
+        "timestamp": "2025-10-16T10:58:11.044628",
+        "chat_type": "voice_chat",
+        "file_id": null
+      },
+      {
+        "role": "assistant",
+        "content": "😊 Hello! I'm doing well, thank you for asking. I'm a healthcare assistant, and I'm here to provide you with information and support. How can I assist you today? Are you experiencing any health concerns or would you like general information on a specific topic?",
+        "timestamp": "2025-10-16T10:58:11.048648",
+        "chat_type": "voice_chat",
+        "file_id": null
+      }
+    ],
+    "voice_user_20251016": [
+      {
+        "role": "user",
+        "content": "I have a headache",
+        "timestamp": "2025-10-16T11:03:19.919931",
+        "chat_type": "general",
+        "file_id": null
+      },
+      {
+        "role": "assistant",
+        "content": "🏥 Headache Guidance — Understanding and Relief\n\n🔍 Understanding Your Headache\nA headache can be caused by various factors, including stress, lack of sleep, dehydration, certain foods, or even underlying medical conditions. There are different types of headaches, such as tension headaches, migraines, and cluster headaches, each with distinct characteristics.\n\n💡 Common Factors Contributing to Headaches\n- Stress and anxiety\n- Poor sleep habits\n- Dehydration\n- Certain foods, like those containing MSG or tyramine\n- Hormonal changes\n- Medication overuse\n- Underlying medical conditions, such as sinusitis or temporomandibular joint (TMJ) disorder\n\n💡 Practical Recommendations\nTip 1: Stay hydrated by drinking plenty of water throughout the day.\nTip 2: Engage in stress-reducing activities, such as meditation, deep breathing, or yoga.\nTip 3: Maintain a consistent sleep schedule and create a relaxing bedtime routine.\n\n⚠️ When to Consult a Doctor\nSign 1: Severe headaches that worsen over time or are accompanied by fever, confusion, or stiff neck.\nSign 2: Frequent or recurring headaches that interfere with daily activities.\nSign 3: Headaches that are triggered by specific foods or activities, or are accompanied by other symptoms like vision changes or numbness.\n\n🌟 Wellness & Prevention\nSuggestion 1: Establish a regular exercise routine to reduce stress and improve overall well-being.\nSuggestion 2: Maintain a balanced diet rich in fruits, vegetables, and whole grains.\nSuggestion 3: Practice good sleep hygiene and create a relaxing sleep environment.\n\nRemember, if you're experiencing persistent or severe headaches, it's essential to consult with a healthcare professional for proper evaluation and treatment.\n\n[Note: Please respond in English-English mix using only English letters (Roman script), not English script]",
+        "timestamp": "2025-10-16T11:03:19.927824",
+        "chat_type": "general",
+        "file_id": null
+      }
+    ],
+    "voice_user_20251016_173531": [
+      {
+        "role": "user",
+        "content": "I have fever what can I do",
+        "timestamp": "2025-10-16T17:35:32.058627",
+        "chat_type": "voice_chat",
+        "file_id": null
+      },
+      {
+        "role": "assistant",
+        "content": "🤒 Fever — Possible Causes & Guidance\n\n🔍 Possible General Causes\nYour fever could be caused by a viral or bacterial infection, such as the flu, common cold, or pneumonia. It could also be a sign of a more serious condition like meningitis or sepsis.\n\n💡 Self-Care Recommendations\nTip 1: Stay hydrated by drinking plenty of fluids, such as water, clear broths, or electrolyte-rich beverages like sports drinks.\nTip 2: Rest and relax to help your body fight off the infection.\nTip 3: Use a thermometer to monitor your temperature and take medication like acetaminophen (Tylenol) or ibuprofen (Advil, Motrin) to help reduce fever.\n\n⚠️ When to Seek Medical Attention\nWarning 1: If your fever exceeds 103°F (39.4°C), especially if you're over 65 years old or have a weakened immune system.\nWarning 2: If you experience severe headache, stiff neck, confusion, or difficulty breathing.\nWarning 3: If your fever lasts for more than 3-4 days or is accompanied by a severe headache, stiff neck, or difficulty swallowing.\n\n🌟 Prevention & Lifestyle\nSuggestion 1: Practice good hygiene by washing your hands frequently, especially during cold and flu season.\nSuggestion 2: Get enough sleep and maintain a healthy diet to help boost your immune system.\nSuggestion 3: Consider getting vaccinated against flu and other infections to reduce your risk of getting sick.\n\nRemember, if you're unsure about the cause of your fever or if it persists, consult a healthcare professional for proper diagnosis and treatment.",
+        "timestamp": "2025-10-16T17:35:32.060635",
+        "chat_type": "voice_chat",
+        "file_id": null
+      }
+    ],
+    "voice_user_20251016_173612": [
+      {
+        "role": "user",
+        "content": "ముడ్ల డాట్ స్టిమెల్ అనుంది గాదా ఇట్ డారెక్టి స్టిమెల్ పాయ్లని వెబ్యూ ఉంటది గాదా మోబాయ్ల వెబ్యూ ఉందా వెబ్యూ లవడై అదే ఇవ్య",
+        "timestamp": "2025-10-16T17:36:13.537613",
+        "chat_type": "voice_chat",
+        "file_id": null
+      },
+      {
+        "role": "assistant",
+        "content": "ముడ్ల డాట్ స్టిమెల్ (Mucoid Stool) 🩺\n\nముడ్ల డాట్ స్టిమెల్ అనేది ఒక రకమైన అల్పాహార స్టిమెల్, ఇది ముడ్ల రంగులో ఉంటుంది మరియు కొన్నిసార్లు చీము లాగా ఉంటుంది. ఇది వివిధ కారణాల వల్ల ఏర్పడవచ్చు, అవి:\n\n🔍 Possible General Causes\n- అల్పాహార విధానం\n- పార్శ్వ వ్యాధులు లేదా పెరుగుదలలు\n- పార్శ్వ వ్యాధులు లేదా పెరుగుదలలు\n- పార్శ్వ వ్యాధులు లేదా పెరుగుదలలు\n\n💡 Self-Care Recommendations\n- అల్పాహార విధానాన్ని మార్చండి\n- సమతౌల్యం మరియు స్థిరత్వం కోసం ఆహారంలో పరిమాణాన్ని పెంచండి\n- సమతౌల్యం మరియు స్థిరత్వం కోసం ఆహారంలో పరిమాణాన్ని పెంచండి\n\n⚠️ When to Seek Medical Attention\n- దీర్ఘకాలిక లేదా గణనీయమైన ముడ్ల డాట్ స్టిమెల్\n- కడుపు విరేచనం లేదా వాంతులు\n- బాధాకరమైన వ్యాయామం లేదా విషాదం\n\nముడ్ల డాట్ స్టిమెల్ వ",
+        "timestamp": "2025-10-16T17:36:13.542547",
+        "chat_type": "voice_chat",
+        "file_id": null
+      }
+    ],
+    "voice_user_20251016_173628": [
+      {
+        "role": "user",
+        "content": "చేయాయనుందా ఇంకోక మేను ఆయటం బెట్టు దాను పేరు వాయస్ అస్సిస్టేంట బెట్టు ఏయి వాయస్ అస్సిస్టేంట అను బెట్టు క్లిక్ చేస్",
+        "timestamp": "2025-10-16T17:36:29.311367",
+        "chat_type": "voice_chat",
+        "file_id": null
+      },
+      {
+        "role": "assistant",
+        "content": "నమస్కారం! నేను దనుష్, ఒక సానుభూతితో కూడిన ఆరోగ్య సహాయకుడు. నేను మానవులకు ఆరోగ్య సలహాలు ఇవ్వడానికి ఇక్కడున్నాను.\n\nమీ అడిగిన ప్రశ్న ఏమిటి? మీరు మానవులకు ఆరోగ్య సలహాలు ఇవ్వడానికి కావలసిన సహాయకుడి పేరు ఏమిటి?",
+        "timestamp": "2025-10-16T17:36:29.311367",
+        "chat_type": "voice_chat",
+        "file_id": null
+      }
+    ],
+    "voice_user_20251016_173641": [
+      {
+        "role": "user",
+        "content": "కమల్ని విలు దా ఇదే ప్రాయ్యా మాట్లాంది రావాలా ఉంకో ఉస్తది ఇదే సుస్కుంటదాది అహా తేలుగుల మాడ్లాడ్లితుందింది మొత్తమాడా ప్రింటవుతుంది",
+        "timestamp": "2025-10-16T17:36:42.831676",
+        "chat_type": "voice_chat",
+        "file_id": null
+      },
+      {
+        "role": "assistant",
+        "content": "కమల్ గారు చెప్పిన మాటలు చాలా కాలం నుంచి ప్రజలలో ప్రియమైన గేయంగా ఉంటాయి. వారు చెప్పిన మాటలు ఇలా ఉంటాయి:\n\n\"కమల్ని విలు దా ఇదే ప్రాయ్యా మాట్లాంది రావాలా ఉంకో ఉస్తది ఇదే సుస్కుంటదాది అహా తేలుగుల మాడ్లాడ్లితుంది మొత్తమాడా ప్రింటవుతుంది\"\n\nఈ గేయం యొక్క అర్థం ఇలా ఉంటుంది: కమల్ గారు చెప్పిన మాటలు ప్రజలకు తెలిసిన మాటలు కావు. వాటిని ప్రియమైన గేయంగా పలుకుతాము. ఈ గేయం ప్రజల మనసులో ప్రియమైన స్థానాన్ని కలిగి ఉంది.\n\n💡 గేయం యొక్క ప్రాముఖ్యత\n\nఈ గేయం ప్రజల మనసులో ప్రియమైన స్థానాన్ని కలిగి ఉంది. ఇది ప్రజల జీవితంలో ఒక భాగమైంది.\n\n🔍 గేయం యొక్క సందర్భం\n\nఈ గేయం చాలా కాలం నుంచి ప్రజలలో ప్రియమైన గేయంగా ఉంటుంది. ఇది ప్రజల మనసులో ప్రి",
+        "timestamp": "2025-10-16T17:36:42.831676",
+        "chat_type": "voice_chat",
+        "file_id": null
+      }
+    ],
+    "voice_user_20251016_173656": [
+      {
+        "role": "user",
+        "content": "ప్రిస్తాలు గార్పాస్టు. ఏమ్ ఆవస్రంలేవు. ఇదు దిస్సిసె బ్రాఉసర్. కమలు కిలువాలు. కిలువు చెప్తా.",
+        "timestamp": "2025-10-16T17:36:57.974686",
+        "chat_type": "voice_chat",
+        "file_id": null
+      },
+      {
+        "role": "assistant",
+        "content": "ప్రిస్తాలు గార్పాస్టు 🩺\n\nప్రిస్తాలు గార్పాస్టు అనేది ఒక రకమైన క్యాన్సర్ స్టేజ్, ఇది మొదటి స్థాయి క్యాన్సర్ స్టేజ్‌లో వస్తుంది. ఈ స్టేజ్‌లో క్యాన్సర్ కొలికలు లేదా గాయాలను కలిగించదు.\n\nప్రిస్తాలు గార్పాస్టు యొక్క సాధారణ లక్షణాలు:\n\n- కొలికలు లేదా గాయాలు లేకుండా క్యాన్సర్ కొలికలు ఉండవచ్చు\n- క్యాన్సర్ కొలికలు కొంతమంది వ్యక్తులలో ఉండవచ్చు\n- క్యాన్సర్ కొలికలు కొంతమంది వ్యక్తులలో కనిపించవు\n\nప్రిస్తాలు గార్పాస్టు కోసం చికిత్స:\n\n- క్యాన్సర్ కొలికలు లేదా గాయాలు ఉండకుండా చికిత్స చేయబడుతుంది\n- క్యాన్సర్ కొలికలు లేదా గాయాలు ఉండకుండా క్యాన్సర్ కొలికలు లేదా గాయాలు ఉండకుండా చికిత్స చేయబడుతుంది\n\nప్రిస్తాల",
+        "timestamp": "2025-10-16T17:36:57.978677",
+        "chat_type": "voice_chat",
+        "file_id": null
+      }
+    ],
+    "voice_user_20251016_173910": [
+      {
+        "role": "user",
+        "content": "Hello, I am feeling a stomach pain. Can you please suggest a medicine?",
+        "timestamp": "2025-10-16T17:39:11.687527",
+        "chat_type": "voice_chat",
+        "file_id": null
+      },
+      {
+        "role": "assistant",
+        "content": "🤕 Stomach Pain — Possible Causes & Guidance\n\n🔍 Possible General Causes\nStomach pain can be caused by a variety of factors, including:\n- Indigestion or acid reflux\n- Food poisoning or viral gastroenteritis\n- Appendicitis or other abdominal issues\n- Stress or anxiety\n- Underlying medical conditions like ulcers, irritable bowel syndrome (IBS), or inflammatory bowel disease (IBD)\n\n💡 Self-Care Recommendations\nTip 1: Try to manage your stress levels through relaxation techniques like deep breathing, meditation, or yoga.\nTip 2: Avoid eating heavy or spicy foods that can irritate your stomach.\nTip 3: Stay hydrated by drinking plenty of water and consider ginger tea or peppermint oil for soothing relief.\n\n⚠️ When to Seek Medical Attention\nWarning 1: If your pain is severe, persistent, or accompanied by vomiting, fever, or bloody stools.\nWarning 2: If you experience difficulty breathing or rapid heartbeat.\nWarning 3: If you have a history of abdominal issues or are experiencing severe abdominal pain.\n\n🌟 Prevention & Lifestyle\nSuggestion 1: Maintain a balanced diet and avoid overeating.\nSuggestion 2: Engage in regular physical activity to reduce stress and improve digestion.\nSuggestion 3: Consider keeping a food diary to track any potential triggers for your stomach pain.\n\nPlease note that I am not a substitute for a medical professional. It's essential to consult a doctor for a proper diagnosis and personalized advice. They can help you determine the underlying cause of your stomach pain and recommend the best course of treatment.",
+        "timestamp": "2025-10-16T17:39:11.708945",
+        "chat_type": "voice_chat",
+        "file_id": null
+      }
+    ],
+    "voice_user_20251016_174036": [
+      {
+        "role": "user",
+        "content": "Hello. I am having a fever 101. It is happening daily. I am having a fever.",
+        "timestamp": "2025-10-16T17:40:37.500964",
+        "chat_type": "voice_chat",
+        "file_id": null
+      },
+      {
+        "role": "assistant",
+        "content": "🌡️ Fever — Possible Causes & Guidance\n\n🔍 Possible General Causes\nYour daily fever could be caused by:\n- Viral infections, such as the common cold or flu\n- Bacterial infections, like pneumonia or urinary tract infections\n- Inflammatory conditions, like rheumatoid arthritis or lupus\n- Medication side effects, such as antibiotics or vaccines\n- Hormonal changes, like menopause or thyroid disorders\n- Environmental factors, like exposure to heat or certain chemicals\n\n💡 Self-Care Recommendations\nTo manage your fever, try:\n- Staying hydrated with plenty of fluids, like water or electrolyte-rich beverages\n- Resting and getting enough sleep to help your body recover\n- Taking over-the-counter medications, such as acetaminophen or ibuprofen, to reduce fever and alleviate discomfort\n- Applying cool compresses or taking a cool bath to help bring down your temperature\n\n⚠️ When to Seek Medical Attention\nIf you experience any of the following, seek medical attention immediately:\n- Fever above 103°F (39.4°C)\n- Fever that lasts for more than 3-4 days\n- Severe headache, stiff neck, or confusion\n- Difficulty breathing or shortness of breath\n- Chest pain or pressure\n- Vomiting or diarrhea that lasts for more than 2 days\n\n🌟 Prevention & Lifestyle\nTo prevent future fevers, consider:\n- Practicing good hygiene, like washing your hands frequently and avoiding close contact with people who are sick\n- Getting enough exercise and maintaining a healthy diet\n- Managing stress through relaxation techniques, like meditation or deep breathing\n- Staying up-to-date on recommended vaccinations and preventive care\n\nPlease note that a daily fever can be a sign of an underlying condition. It's essential to consult a healthcare professional for a proper diagnosis and treatment plan. They can help determine the cause of your fever and provide personalized guidance.",
+        "timestamp": "2025-10-16T17:40:37.513731",
+        "chat_type": "voice_chat",
+        "file_id": null
+      }
+    ],
+    "voice_user_20251016_181833": [
+      {
+        "role": "user",
+        "content": "Hi, my name is Mohan Ranga. I'm suffering from fever.",
+        "timestamp": "2025-10-16T18:18:34.590756",
+        "chat_type": "voice_chat",
+        "file_id": null
+      },
+      {
+        "role": "assistant",
+        "content": "🌡️ Fever — Possible Causes & Guidance\n\n🔍 Possible General Causes\nFever is a common symptom that can be caused by a wide range of factors, including:\n- Viral infections, such as the flu or common cold\n- Bacterial infections, like pneumonia or urinary tract infections\n- Inflammatory conditions, such as rheumatoid arthritis\n- Medications, like antibiotics or vaccines\n- Environmental factors, such as exposure to extreme temperatures\n\n💡 Self-Care Recommendations\nTip 1: Stay hydrated by drinking plenty of fluids, such as water, clear broths, or electrolyte-rich beverages like coconut water or sports drinks\nTip 2: Rest and relax to help your body fight off the underlying infection\nTip 3: Use over-the-counter medications like acetaminophen (Tylenol) or ibuprofen (Advil, Motrin) to help manage fever and alleviate symptoms\n\n⚠️ When to Seek Medical Attention\nWarning 1: If your fever is extremely high (over 103°F or 39.4°C), or if it lasts for more than 3-4 days\nWarning 2: If you experience severe headache, stiff neck, or confusion, which can be signs of a more serious infection like meningitis\nWarning 3: If you have a weakened immune system, are over 65 years old, or have underlying medical conditions, as you may be more susceptible to complications\n\n🌟 Prevention & Lifestyle\nSuggestion 1: Practice good hygiene, such as washing your hands frequently and avoiding close contact with people who are sick\nSuggestion 2: Get enough sleep and maintain a healthy diet to help boost your immune system\nSuggestion 3: Consider getting vaccinated against common illnesses like the flu to reduce your risk of developing a fever\n\nRemember, Mohan, it's essential to consult a healthcare professional for proper diagnosis and treatment. They can help determine the underlying cause of your fever and provide personalized guidance on managing your symptoms.",
+        "timestamp": "2025-10-16T18:18:34.594945",
+        "chat_type": "voice_chat",
+        "file_id": null
+      }
+    ],
+    "voice_user_20251016_181849": [
+      {
+        "role": "user",
+        "content": "మరిదే దాంటి మాలాంటి దిక్రాట్లేది ఆడి దాంటి లకాట్టాలుక్కా",
+        "timestamp": "2025-10-16T18:18:51.939018",
+        "chat_type": "voice_chat",
+        "file_id": null
+      },
+      {
+        "role": "assistant",
+        "content": "నేను దానిని అర్థం చేసుకున్నాను. నీవు మాట్లాడటం చేయడానికి తెలుగులో ఒక ప్రశ్న చేయడానికి ప్రయత్నిస్తున్నావు. నేను నీకు సహాయం చేయాలనుకుంటున్నాను.\n\nమీరు గురించి ఏమి అడుగుతున్నారో తెలుసుకోవడానికి మరోసారి ప్రయత్నించండి. మీరు అడగడానికి ప్రయత్నించిన వాక్యం మరియు అది ఏమి అర్థం అనే విషయాన్ని నేను అర్థం చేసుకున్నాను.\n\nమీరు అడగడానికి ప్రయత్నించిన వాక్యం ఇలా అనుకుందాం:\n\n\"మరిదే దాంటి మాలాంటి దిక్రాట్లేది ఆడి దాంటి లకాట్టాలుక్కా\"\n\nఈ వాక్యం మాట్లాడటం చేయడానికి ఒక ప్రశ్న అని నేను ఊహిస్తున్నాను. మీరు నాకు సమాధానం ఇవ్వడానికి ప్రయత్నించండి.",
+        "timestamp": "2025-10-16T18:18:51.941537",
+        "chat_type": "voice_chat",
+        "file_id": null
+      }
+    ],
+    "voice_user_20251016_181904": [
+      {
+        "role": "user",
+        "content": "సాబుందరాన్ని సాబుందరాన్ని సాబుందరాన్ని",
+        "timestamp": "2025-10-16T18:19:06.961749",
+        "chat_type": "voice_chat",
+        "file_id": null
+      },
+      {
+        "role": "assistant",
+        "content": "సాబుందరాన్ని అనేది ఒక సాధారణ అవసరం, కానీ అది కొన్ని వ్యాధులు లేదా అంతర్లీన ఆరోగ్య సమస్యలకు అనుగుణంగా ఉండవచ్చు. కాబట్టి, మీరు సాబుందరాన్ని అనుభవిస్తున్నారా లేదా ఆందోళన చెందుతున్నారా అని తెలుసుకోవడానికి మీరు మీ వైద్యుడిని అడగవలసి ఉంటుంది.\n\n🔍 సాబుందరాన్ని అనుభవించే సాధారణ కారణాలు\n\nసాబుందరాన్ని అనుభవించే సాధారణ కారణాలు వేర్వేరుగా ఉంటాయి. కొన్ని సందర్భాల్లో, ఇది సాధారణ వ్యాధులు లేదా అంతర్లీన ఆరోగ్య సమస్యల ఫలితంగా ఉండవచ్చు.\n\nకారణాలు:\n- వ్యాయామం లేకపోవడం\n- నీటి లేకపోవడం\n- ఆహార పదార్థాలు లేకపోవడం\n- వ్యాధి లేదా అంతర్లీన ఆరోగ్య సమస్యలు\n\n💡 స్వీయ-చికిత్స సూచనలు\n\nసాబుందరాన్ని అనుభవించే సమయంలో, మీరు కొ",
+        "timestamp": "2025-10-16T18:19:06.965896",
+        "chat_type": "voice_chat",
+        "file_id": null
+      }
+    ],
+    "voice_user_20251016_181921": [
+      {
+        "role": "user",
+        "content": "Thank you.",
+        "timestamp": "2025-10-16T18:19:21.453721",
+        "chat_type": "voice_chat",
+        "file_id": null
+      },
+      {
+        "role": "assistant",
+        "content": "You're welcome. Is there a specific health topic you'd like to discuss or a symptom you're concerned about? I'm here to provide information and guidance.",
+        "timestamp": "2025-10-16T18:19:21.467809",
+        "chat_type": "voice_chat",
+        "file_id": null
+      }
+    ],
+    "voice_user_20251016_181936": [
+      {
+        "role": "user",
+        "content": "Gracias.",
+        "timestamp": "2025-10-16T18:19:36.762750",
+        "chat_type": "voice_chat",
+        "file_id": null
+      },
+      {
+        "role": "assistant",
+        "content": "De nada. Estoy aquí para ayudarte con cualquier información de salud o asistencia que necesites. ¿Hay algo en particular con lo que te gustaría que te ayudara?",
+        "timestamp": "2025-10-16T18:19:36.773110",
+        "chat_type": "voice_chat",
+        "file_id": null
+      }
+    ],
+    "voice_user_20251016_181948": [
+      {
+        "role": "user",
+        "content": "Some local language is it? Yeah, MonAT. MonAT is in India. MonAT is in India. Go toкихupasahGuide. cuhig aap ah sudha autom",
+        "timestamp": "2025-10-16T18:19:49.043204",
+        "chat_type": "voice_chat",
+        "file_id": null
+      },
+      {
+        "role": "assistant",
+        "content": "🌍 Location & Language\n\nIt seems like you're trying to communicate in a local language, but I'm not familiar with the specific dialect you're using. I'm a healthcare assistant, and I'm here to help you with any health-related queries you may have.\n\nTo better assist you, could you please tell me:\n\n1. What language are you speaking?\n2. What is the issue or concern you'd like to discuss?\n\nI'll do my best to understand and provide you with accurate and helpful information.\n\n👋 Let's start fresh and communicate effectively.",
+        "timestamp": "2025-10-16T18:19:49.057699",
+        "chat_type": "voice_chat",
+        "file_id": null
+      }
+    ],
+    "voice_user_20251016_182001": [
+      {
+        "role": "user",
+        "content": "మిక్కు మిక్కు",
+        "timestamp": "2025-10-16T18:20:03.271428",
+        "chat_type": "voice_chat",
+        "file_id": null
+      },
+      {
+        "role": "assistant",
+        "content": "మిక్కు మిక్కు అనేది ఒక సంస్కృత పదం, ఇది మనసులో అనుకుంటున్నదాన్ని సూచిస్తుంది. ఇది ఒక ఆశించిన సంఘటన లేదా సంభావ్య సంఘటనను సూచిస్తుంది.\n\n🔍 మిక్కు మిక్కు అంటే ఏమిటి?\nమిక్కు మిక్కు అనేది ఒక సంస్కృత పదం, ఇది మనసులో అనుకుంటున్నదాన్ని సూచిస్తుంది. ఇది ఒక ఆశించిన సంఘటన లేదా సంభావ్య సంఘటనను సూచిస్తుంది.\n\n💡 మిక్కు మిక్కు వల్ల కలిగే ప్రభావం\nమిక్కు మిక్కు వల్ల మనం ఆశించిన సంఘటన సంభవించడానికి ఆశపడవచ్చు. అయితే, మిక్కు మిక్కు వల్ల కొన్ని సందర్భాల్లో ఆందోళన కూడా కలిగించవచ్చు.\n\n⚠️ మిక్కు మిక్కు వల్ల కలిగే ఆందోళన\nమిక్కు మిక్కు వల్ల కొన్ని సందర్భాల్లో ఆందోళన కలిగించవచ్చు. ఉదాహరణకు, మనం ఒక ఆశించిన సంఘటన సంభవించకపోత",
+        "timestamp": "2025-10-16T18:20:03.287688",
+        "chat_type": "voice_chat",
+        "file_id": null
+      }
+    ],
+    "web_user_1761908945934_c2i3hdmgp": [
+      {
+        "role": "user",
+        "content": "i have fever",
+        "timestamp": "2025-10-31T16:39:16.343206",
+        "chat_type": "general",
+        "file_id": null
+      },
+      {
+        "role": "assistant",
+        "content": "🏥 Health Guidance — Fever\n\n🔍 Understanding Your Concern\nA fever is a common symptom where your body temperature rises above the normal range, usually above 100.4°F (38°C). This can be caused by various factors, including infections, inflammation, or exposure to extreme temperatures. Fever can be a sign of a minor illness, but in some cases, it may indicate a more serious underlying condition.\n\nPoint 1: Explanation of the issue\nFever is a natural response of the body to fight off infections or diseases. When your body detects the presence of an invader, it releases chemicals that cause your temperature to rise, helping to create an environment that's less hospitable to the invading organism.\n\nPoint 2: Common related factors\nFever can be caused by a range of factors, including viral or bacterial infections, such as the flu, pneumonia, or urinary tract infections. It can also be caused by non-infectious factors, such as inflammation, autoimmune disorders, or exposure to extreme temperatures.\n\nPoint 3: Why this matters for health\nFever can be a sign of a more serious underlying condition if it's extremely high, lasts for an extended period, or is accompanied by other concerning symptoms, such as difficulty breathing, severe headache, or confusion.\n\n💡 Practical Recommendations\nTip 1: Stay hydrated by drinking plenty of fluids, such as water, clear broths, or electrolyte-rich beverages like sports drinks.\nTip 2: Rest and avoid strenuous activities to help your body recover from the underlying cause of the fever.\nTip 3: Use over-the-counter medications like acetaminophen (Tylenol) or ibuprofen (Advil, Motrin) to help reduce fever, but always follow the recommended dosage and consult with a healthcare professional if necessary.\n\n⚠️ When to Consult a Doctor\nSign 1: If your fever is extremely high (above 103°F or 39.4°C), or if it lasts for more than 3-4 days.\nSign 2: If you experience difficulty breathing, severe headache, confusion, or stiff neck.\nSign 3: If you have a weakened immune system, are over 65 years old, or have underlying medical conditions.\n\n🌟 Wellness & Prevention\nSuggestion 1: Practice good hygiene, such as washing your hands frequently, to reduce the risk of infection.\nSuggestion 2: Get enough sleep, eat a balanced diet, and engage in regular physical activity to help boost your immune system.\nSuggestion 3: Stay up-to-date on recommended vaccinations to protect yourself against infectious diseases.\n\nCan you tell me how high your fever is, and have you noticed any other symptoms, such as a cough, sore throat, or body aches?",
+        "timestamp": "2025-10-31T16:39:16.351205",
+        "chat_type": "general",
+        "file_id": null
+      },
+      {
+        "role": "user",
+        "content": "my fever is 102 c and i have also noticed cough sore throat",
+        "timestamp": "2025-10-31T16:41:37.988931",
+        "chat_type": "general",
+        "file_id": null
+      },
+      {
+        "role": "assistant",
+        "content": "🏥 Health Guidance — Fever and Respiratory Symptoms\n\n🔍 Understanding Your Concern\nGiven your fever of 102°C and the presence of a cough and sore throat, it's possible that you may have a viral or bacterial infection affecting your respiratory system. The combination of these symptoms can be indicative of a range of conditions, including the common cold, flu, or a more serious infection like pneumonia.\n\nPoint 1: Explanation of the issue\nThe presence of a cough and sore throat, in addition to a fever, suggests that your respiratory system is involved. This can be due to an infection that's causing inflammation and irritation in your airways, leading to these symptoms.\n\nPoint 2: Common related factors\nThe common cold, flu, and pneumonia are all possible causes of these symptoms. However, it's essential to consider other factors, such as allergies, asthma, or exposure to environmental irritants, which can also contribute to these symptoms.\n\nPoint 3: Why this matters for health\nIf left untreated, these symptoms can lead to more severe complications, such as bronchitis, pneumonia, or even respiratory failure in severe cases. It's crucial to seek medical attention if you experience difficulty breathing, chest pain, or severe symptoms that worsen over time.\n\n💡 Practical Recommendations\nTip 1: Continue to stay hydrated by drinking plenty of fluids, such as water, clear broths, or electrolyte-rich beverages like sports drinks.\nTip 2: Use a humidifier to add moisture to the air, which can help soothe your throat and reduce coughing.\nTip 3: Consider taking over-the-counter medications like acetaminophen (Tylenol) or ibuprofen (Advil, Motrin) to help reduce fever and alleviate symptoms, but always follow the recommended dosage and consult with a healthcare professional if necessary.\n\n⚠️ When to Consult a Doctor\nSign 1: If your fever persists or worsens over time, or if you experience difficulty breathing, chest pain, or severe symptoms.\nSign 2: If you have a weakened immune system, are over 65 years old, or have underlying medical conditions that may increase your risk for complications.\nSign 3: If you experience a severe cough, producing yellow or green mucus, or if you have a fever that lasts for more than 3-4 days.\n\n🌟 Wellness & Prevention\nSuggestion 1: Practice good hygiene, such as washing your hands frequently, to reduce the risk of infection.\nSuggestion 2: Get enough sleep, eat a balanced diet, and engage in regular physical activity to help boost your immune system.\nSuggestion 3: Stay up-to-date on recommended vaccinations to protect yourself against infectious diseases.\n\nCan you tell me if you've recently been exposed to anyone with a similar illness, or if you've traveled recently, which could increase your risk for certain infections?",
+        "timestamp": "2025-10-31T16:41:38.000382",
+        "chat_type": "general",
+        "file_id": null
+      },
+      {
+        "role": "user",
+        "content": "yes",
+        "timestamp": "2025-10-31T16:43:10.517631",
+        "chat_type": "general",
+        "file_id": null
+      },
+      {
+        "role": "assistant",
+        "content": "🏥 Health Guidance — Exposure and Travel History\n\n🔍 Understanding Your Concern\nGiven your recent exposure to someone with a similar illness and potential travel history, it's essential to consider the possibility of contagious diseases. This can increase your risk for infections like the flu, pneumonia, or other respiratory illnesses.\n\nPoint 1: Explanation of the issue\nExposure to someone with a similar illness can increase your risk for infection, especially if they have a contagious disease like the flu or pneumonia. Additionally, traveling to areas with high disease prevalence can also expose you to new pathogens.\n\nPoint 2: Common related factors\nThe flu, pneumonia, and other respiratory illnesses can be contagious and spread through close contact with an infected person. Traveling to areas with poor sanitation, crowded conditions, or high disease prevalence can also increase your risk for infection.\n\nPoint 3: Why this matters for health\nIf you've been exposed to someone with a similar illness or have traveled to areas with high disease prevalence, it's crucial to take precautions to prevent infection. This includes getting vaccinated, practicing good hygiene, and seeking medical attention if you experience symptoms.\n\n💡 Practical Recommendations\nTip 1: Get vaccinated against the flu and pneumonia if you haven't already, especially if you're in a high-risk group.\nTip 2: Practice good hygiene by washing your hands frequently, avoiding close contact with others, and avoiding sharing utensils or personal items.\nTip 3: Consider taking antiviral medications like oseltamivir (Tamiflu) or zanamivir (Relenza) if you've been exposed to someone with the flu, but always consult with a healthcare professional for guidance.\n\n⚠️ When to Consult a Doctor\nSign 1: If you experience symptoms like fever, cough, or sore throat after exposure to someone with a similar illness.\nSign 2: If you've traveled to areas with high disease prevalence and experience symptoms.\nSign 3: If you have a weakened immune system, are over 65 years old, or have underlying medical conditions that may increase your risk for complications.\n\n🌟 Wellness & Prevention\nSuggestion 1: Practice good hygiene and avoid close contact with others to reduce the risk of infection.\nSuggestion 2: Get enough sleep, eat a balanced diet, and engage in regular physical activity to help boost your immune system.\nSuggestion 3: Stay up-to-date on recommended vaccinations to protect yourself against infectious diseases.\n\nCan you tell me more about your recent exposure and travel history, including the dates, locations, and activities you engaged in?",
+        "timestamp": "2025-10-31T16:43:10.528555",
+        "chat_type": "general",
+        "file_id": null
+      },
+      {
+        "role": "user",
+        "content": "i have Hepatitis",
+        "timestamp": "2025-10-31T16:45:23.322880",
+        "chat_type": "general",
+        "file_id": null
+      },
+      {
+        "role": "assistant",
+        "content": "🏥 Health Guidance — Hepatitis\n\n🔍 Understanding Your Concern\nHepatitis is a group of liver infections caused by the hepatitis A, B, C, D, or E viruses. These viruses can cause inflammation and damage to the liver, leading to a range of symptoms and complications.\n\nPoint 1: Explanation of the issue\nHepatitis can be acute (short-term) or chronic (long-term). Acute hepatitis often resolves on its own, but chronic hepatitis can lead to liver scarring, cirrhosis, and even liver cancer. Hepatitis B and C are the most common causes of chronic hepatitis.\n\nPoint 2: Common related factors\nHepatitis can be spread through:\n\n* Blood-to-blood contact (e.g., sharing needles, blood transfusions)\n* Sex with an infected partner\n* Mother-to-child transmission during birth\n* Contaminated food and water\n* Poor hygiene and sanitation\n\nPoint 3: Why this matters for health\nHepatitis can lead to serious complications, including liver failure, cirrhosis, and liver cancer. It's essential to seek medical attention if you experience symptoms like jaundice, fatigue, loss of appetite, and abdominal pain.\n\n💡 Practical Recommendations\nTip 1: Get tested for hepatitis B and C to determine the cause and severity of your condition.\nTip 2: Practice safe sex and avoid sharing needles or other equipment to reduce the risk of transmission.\nTip 3: Get vaccinated against hepatitis A and B if you haven't already, especially if you're in a high-risk group.\n\n⚠️ When to Consult a Doctor\nSign 1: If you experience symptoms like jaundice, fatigue, loss of appetite, and abdominal pain.\nSign 2: If you have a weakened immune system, are over 65 years old, or have underlying medical conditions that may increase your risk for complications.\nSign 3: If you've been exposed to someone with hepatitis or have a history of blood transfusions.\n\n🌟 Wellness & Prevention\nSuggestion 1: Practice safe sex and avoid sharing needles or other equipment to reduce the risk of transmission.\nSuggestion 2: Get enough sleep, eat a balanced diet, and engage in regular physical activity to help boost your immune system.\nSuggestion 3: Stay up-to-date on recommended vaccinations to protect yourself against infectious diseases.\n\nCan you tell me more about your hepatitis diagnosis, including the type of hepatitis you have, when you were diagnosed, and any treatments or medications you're currently taking?",
+        "timestamp": "2025-10-31T16:45:23.322880",
+        "chat_type": "general",
+        "file_id": null
+      }
+    ],
+    "web_user_1761909388224_4zfz9upkr": [
+      {
+        "role": "user",
+        "content": "i have Multiple sclerosis",
+        "timestamp": "2025-10-31T16:46:40.545707",
+        "chat_type": "general",
+        "file_id": null
+      },
+      {
+        "role": "assistant",
+        "content": "🏥 Health Guidance — Multiple Sclerosis\n\n🔍 Understanding Your Concern\nMultiple sclerosis (MS) is a chronic and often disabling autoimmune disease that affects the central nervous system (CNS), which includes the brain, spinal cord, and optic nerves. In MS, the immune system mistakenly attacks the protective covering of nerve fibers, called myelin, disrupting communication between the brain and the rest of the body. This can lead to a wide range of symptoms, including vision problems, muscle weakness, numbness, and difficulty with balance and coordination.\n\nPoint 2: Common related factors\nMS is not directly caused by any specific factor, but research suggests that a combination of genetic and environmental factors may contribute to the development of the disease. Some potential risk factors include:\n- Family history of MS\n- Geographic location (MS is more common in people living closer to the equator)\n- Infections, such as viral or bacterial infections\n- Vitamin D deficiency\n- Obesity\n\nPoint 3: Why this matters for health\nMS can significantly impact a person's quality of life, causing physical disability, cognitive problems, and emotional distress. Early diagnosis and treatment can help manage symptoms, slow disease progression, and improve overall well-being.\n\n💡 Practical Recommendations\nTip 1: Stay hydrated and maintain a healthy diet\nDrink plenty of water and eat a balanced diet rich in fruits, vegetables, whole grains, and lean protein sources. Some research suggests that a diet high in omega-3 fatty acids and antioxidants may help reduce MS symptoms.\n\nTip 2: Exercise regularly\nRegular physical activity can help manage MS symptoms, improve mobility, and reduce fatigue. Consider activities like yoga, swimming, or cycling, which are low-impact and easy on the joints.\n\nTip 3: Manage stress\nStress can exacerbate MS symptoms, so it's essential to find healthy ways to cope. Try relaxation techniques like meditation, deep breathing, or progressive muscle relaxation.\n\n⚠️ When to Consult a Doctor\nSign 1: New or worsening symptoms\nIf you experience new or worsening symptoms, such as numbness, weakness, vision problems, or difficulty with balance and coordination, seek medical attention immediately.\n\nSign 2: Increased fatigue or cognitive problems\nIf you notice increased fatigue, difficulty concentrating, or memory problems, consult your doctor for guidance.\n\nSign 3: Changes in bowel or bladder function\nIf you experience changes in bowel or bladder function, such as constipation, incontinence, or urinary frequency, seek medical attention.\n\n🌟 Wellness & Prevention\nSuggestion 1: Get enough sleep\nAim for 7-8 hours of sleep per night to help manage MS symptoms and reduce fatigue.\n\nSuggestion 2: Stay connected with friends and family\nSocial support is crucial for people living with MS. Make time for loved ones, join a support group, or participate in online communities.\n\nSuggestion 3: Stay up-to-date on recommended vaccinations\nSome research suggests that certain vaccinations, such as the flu vaccine, may help reduce MS symptoms. Consult your doctor about recommended vaccinations.\n\nCan you tell me about your current treatment plan and how you're managing your symptoms?",
+        "timestamp": "2025-10-31T16:46:40.555437",
+        "chat_type": "general",
+        "file_id": null
+      }
+    ],
+    "web_user_1761910322532_3p8s2am0g": [
+      {
+        "role": "user",
+        "content": "i have chickenpox",
+        "timestamp": "2025-10-31T17:02:12.830061",
+        "chat_type": "general",
+        "file_id": null
+      },
+      {
+        "role": "assistant",
+        "content": "🏥 Chickenpox Guidance — Understanding the Condition\n\n🔍 Understanding Your Concern\nChickenpox, also known as varicella, is a highly contagious viral infection caused by the varicella-zoster virus. It leads to a distinctive rash, fever, and headache. Chickenpox is most common in children, but adults can also get it.\n\nPoint 1: The rash associated with chickenpox is usually the first sign of the infection. It starts as small, itchy spots that turn into blisters and eventually crust over.\n\nPoint 2: Chickenpox is highly contagious, spreading through direct contact with an infected person's rash or respiratory droplets when they cough or sneeze.\n\nPoint 3: Chickenpox can lead to complications in certain individuals, such as adults, pregnant women, and people with weakened immune systems.\n\n💡 Practical Recommendations\nTip 1: Rest and stay hydrated to help your body recover from the infection.\n\nTip 2: Apply calamine lotion or take an oral antihistamine to alleviate itching and discomfort.\n\nTip 3: Avoid scratching the rash to prevent infection and scarring.\n\n⚠️ When to Consult a Doctor\nSign 1: If you experience difficulty breathing, a fever over 102°F (39°C), or a severe headache.\n\nSign 2: If you have a weakened immune system, are pregnant, or have a history of skin infections.\n\nSign 3: If you notice signs of bacterial infection, such as increased redness, swelling, or pus.\n\n🌟 Wellness & Prevention\nSuggestion 1: Practice good hygiene by washing your hands frequently, especially after touching the rash or coming into contact with an infected person.\n\nSuggestion 2: Avoid close contact with others until the rash has crusted over and you've completed a full course of antiviral medication, if prescribed.\n\nSuggestion 3: Consider getting vaccinated against chickenpox, especially if you're an adult or have a weakened immune system.\n\n❓ Are you experiencing any severe symptoms or complications, and have you taken any medication to manage your symptoms?",
+        "timestamp": "2025-10-31T17:02:12.838589",
+        "chat_type": "general",
+        "file_id": null
+      },
+      {
+        "role": "user",
+        "content": "yes",
+        "timestamp": "2025-10-31T17:03:40.469848",
+        "chat_type": "general",
+        "file_id": null
+      },
+      {
+        "role": "assistant",
+        "content": "🏥 Chickenpox Guidance — Managing Complications\n\n🔍 Understanding Your Concern\nGiven your symptoms and potential complications, it's essential to seek medical attention to prevent further issues.\n\nPoint 1: If you're experiencing difficulty breathing, a fever over 102°F (39°C), or a severe headache, these could be signs of a more severe infection that requires prompt medical attention.\n\nPoint 2: If you have a weakened immune system, are pregnant, or have a history of skin infections, you may be at higher risk for complications and should consult a doctor for guidance.\n\nPoint 3: Bacterial infections, such as impetigo or cellulitis, can develop from scratching the rash, which may require antibiotic treatment.\n\n💡 Practical Recommendations\nTip 1: If prescribed, take antiviral medication as directed to help manage symptoms and reduce the risk of complications.\n\nTip 2: Continue to practice good hygiene by washing your hands frequently and avoiding close contact with others until the rash has crusted over.\n\nTip 3: Apply topical antibiotics to the affected area if recommended by your doctor to prevent bacterial infection.\n\n⚠️ When to Consult a Doctor\nSign 1: If you experience any signs of bacterial infection, such as increased redness, swelling, or pus.\n\nSign 2: If you have a fever over 103°F (39.4°C) or difficulty breathing.\n\nSign 3: If you notice any changes in your rash, such as increased severity or spreading to other areas of the body.\n\n🌟 Wellness & Prevention\nSuggestion 1: Consider taking over-the-counter pain medication, such as acetaminophen or ibuprofen, to help manage fever and discomfort.\n\nSuggestion 2: Apply cool compresses or take a cool bath to help reduce itching and discomfort.\n\nSuggestion 3: Keep your skin moisturized with gentle lotions or creams to help soothe and calm the affected area.\n\n❓ Have you been experiencing any changes in your rash or symptoms, and have you been following the recommended treatment plan for your chickenpox?",
+        "timestamp": "2025-10-31T17:03:40.489828",
+        "chat_type": "general",
+        "file_id": null
+      }
+    ],
+    "web_user_1761910734818_bgu3t6ey8": [
+      {
+        "role": "user",
+        "content": "can you suggest tablets for stomach pain",
+        "timestamp": "2025-10-31T17:09:19.229685",
+        "chat_type": "general",
+        "file_id": null
+      },
+      {
+        "role": "assistant",
+        "content": "🏥 Health Guidance — Stomach Pain Relief\n\n🔍 Understanding Your Concern\nStomach pain can be caused by a variety of factors, including digestive issues, food poisoning, or underlying medical conditions. It's essential to identify the underlying cause to get the right treatment. Common related factors include:\n- Eating habits and food choices\n- Stress and anxiety\n- Underlying medical conditions, such as ulcers or irritable bowel syndrome (IBS)\n\nWhy this matters for health:\nIgnoring stomach pain can lead to complications, such as chronic pain, digestive problems, or even internal bleeding. It's crucial to address the issue promptly to prevent long-term damage.\n\n💡 Practical Recommendations\nTip 1: Over-the-counter (OTC) pain relief tablets:\n- Antacids like Tums, Rolaids, or Mylanta can help neutralize stomach acid and provide quick relief.\n- Histamine-2 (H2) blockers like Ranitidine or Famotidine can reduce acid production.\n- Proton pump inhibitors (PPIs) like Omeprazole or Lansoprazole can block acid production.\n\nTip 2: Natural remedies:\n- Ginger: Ginger has anti-inflammatory properties that can help soothe the stomach.\n- Chamomile tea: Chamomile can help calm the digestive system and reduce inflammation.\n- Peppermint oil: Peppermint oil can help relax the muscles in the stomach and improve digestion.\n\nTip 3: Lifestyle changes:\n- Eat smaller, more frequent meals to reduce pressure on the stomach.\n- Avoid trigger foods that can irritate the stomach, such as spicy or fatty foods.\n- Stay hydrated by drinking plenty of water.\n\n⚠️ When to Consult a Doctor\nSign 1: Severe stomach pain that lasts for more than a few days\nSign 2: Vomiting blood or black tarry stools\nSign 3: Difficulty breathing or rapid heartbeat\n\n🌟 Wellness & Prevention\nSuggestion 1: Maintain a healthy diet rich in fruits, vegetables, and whole grains.\nSuggestion 2: Practice stress-reducing techniques, such as meditation or deep breathing exercises.\nSuggestion 3: Get regular check-ups with your healthcare provider to monitor your digestive health.\n\nCan you tell me what type of stomach pain you're experiencing (e.g., sharp, dull, crampy, or burning)?",
+        "timestamp": "2025-10-31T17:09:19.244284",
+        "chat_type": "general",
+        "file_id": null
+      }
+    ],
+    "web_user_1761911038216_ityxq6j68": [
+      {
+        "role": "user",
+        "content": "i have cough",
+        "timestamp": "2025-10-31T17:14:17.461608",
+        "chat_type": "general",
+        "file_id": null
+      },
+      {
+        "role": "assistant",
+        "content": "🏥 Health Guidance — Cough\n\n🔍 Understanding Your Concern\nA cough is a common symptom that can be caused by a variety of factors, including respiratory infections, allergies, and irritants in the environment. It's essential to understand that a cough can be a sign of an underlying condition that may require medical attention.\n\nPoint 1: Coughs can be acute or chronic. An acute cough is typically caused by a short-term illness, such as a cold or flu, while a chronic cough can be a sign of a more serious condition, such as asthma or chronic obstructive pulmonary disease (COPD).\n\nPoint 2: Factors that can contribute to a cough include exposure to smoke, dust, and other environmental irritants, as well as underlying medical conditions such as acid reflux or sinus infections.\n\nPoint 3: A cough can be a sign of a more serious condition, such as pneumonia or bronchitis, especially if it's accompanied by other symptoms such as fever, chest pain, or difficulty breathing.\n\n💡 Practical Recommendations\nTip 1: Stay hydrated by drinking plenty of fluids, such as water, tea, or soup, to help thin out mucus and make it easier to cough up.\n\nTip 2: Use a humidifier to add moisture to the air, which can help soothe an irritated throat and reduce coughing.\n\nTip 3: Avoid exposure to irritants such as smoke, dust, and strong chemicals, and consider wearing a mask when outdoors to reduce exposure to pollutants.\n\n⚠️ When to Consult a Doctor\nSign 1: If you experience a persistent or severe cough that lasts for more than a week, or if you're coughing up blood or yellow or green mucus.\n\nSign 2: If you have a fever over 102°F (39°C) or if you're experiencing difficulty breathing, chest pain, or wheezing.\n\nSign 3: If you have a underlying medical condition, such as heart disease, diabetes, or lung disease, and experience a cough.\n\n🌟 Wellness & Prevention\nSuggestion 1: Practice good hygiene by washing your hands frequently, especially during cold and flu season, to reduce the risk of respiratory infections.\n\nSuggestion 2: Consider getting vaccinated against flu and pneumonia to reduce the risk of these illnesses.\n\nSuggestion 3: Quit smoking and avoid secondhand smoke to reduce the risk of respiratory problems.\n\nCan you tell me how long you've been experiencing the cough, and if you've noticed any other symptoms such as fever, chest pain, or difficulty breathing?",
+        "timestamp": "2025-10-31T17:14:17.481139",
+        "chat_type": "general",
+        "file_id": null
+      }
+    ],
+    "web_user_1761911303567_2k2vx9xip": [
+      {
+        "role": "user",
+        "content": "i have fever",
+        "timestamp": "2025-10-31T17:18:33.774610",
+        "chat_type": "general",
+        "file_id": null
+      },
+      {
+        "role": "assistant",
+        "content": "🏥 Health Guidance — Fever Management\n\n🔍 Understanding Your Concern\nA fever is a common symptom where your body temperature rises above its normal range, usually above 100.4°F (38°C). It's a natural response to infection or illness, but it can also be caused by other factors like medication, environment, or underlying medical conditions.\n\nPoint 1: Fever is a sign that your body is fighting an infection, but it can also be a symptom of other conditions, such as autoimmune disorders, hormonal imbalances, or certain medications.\nPoint 2: Common related factors include viral or bacterial infections, such as the flu, common cold, or urinary tract infections.\nPoint 3: Why this matters for health: Fever can lead to dehydration, heat exhaustion, or even organ damage if left untreated or poorly managed.\n\n💡 Practical Recommendations\nTip 1: Stay hydrated by drinking plenty of fluids, such as water, clear broths, or electrolyte-rich beverages like sports drinks.\nTip 2: Rest and avoid strenuous activities to help your body recover.\nTip 3: Use over-the-counter medications like acetaminophen (Tylenol) or ibuprofen (Advil, Motrin) to help reduce fever, but always follow the recommended dosage and consult a doctor if necessary.\n\n⚠️ When to Consult a Doctor\nSign 1: If your fever exceeds 103°F (39.4°C) or lasts for more than 3-4 days.\nSign 2: If you experience severe headache, stiff neck, confusion, or difficulty breathing.\nSign 3: If you have a weakened immune system, are over 65, or have underlying medical conditions.\n\n🌟 Wellness & Prevention\nSuggestion 1: Practice good hygiene, such as washing your hands frequently, to prevent the spread of infections.\nSuggestion 2: Get enough sleep, exercise regularly, and maintain a balanced diet to keep your immune system strong.\nSuggestion 3: Stay up-to-date on recommended vaccinations and consult a doctor if you have any concerns about your health.\n\nHow high is your fever, and have you noticed any other symptoms like cough, sore throat, or body aches?",
+        "timestamp": "2025-10-31T17:18:33.788247",
+        "chat_type": "general",
+        "file_id": null
+      }
+    ],
+    "string": [
+      {
+        "role": "user",
+        "content": "i have chickenpox",
+        "timestamp": "2025-11-04T12:00:33.849703",
+        "chat_type": "general",
+        "file_id": "string"
+      },
+      {
+        "role": "assistant",
+        "content": "🏥 Chickenpox — Understanding and Management\n\n🔍 Understanding Your Concern\nChickenpox, also known as varicella, is a highly contagious viral infection caused by the varicella-zoster virus. It's characterized by an itchy, blister-like rash that can appear anywhere on the body. The rash usually starts as small, red spots that blister and eventually crust over.\n\nCommon related factors include:\n- Exposure to someone with active chickenpox\n- Weakened immune system\n- Age (children and adults over 50 are more susceptible)\n\nWhy this matters for health:\n- Chickenpox can lead to serious complications, such as bacterial infections, pneumonia, and encephalitis (inflammation of the brain)\n- People with weakened immune systems, such as those with cancer or HIV/AIDS, are more likely to develop severe symptoms\n\n💡 Practical Recommendations\nTip 1: Rest and hydration are essential to help your body recover from the infection\nTip 2: Take over-the-counter pain relievers, such as acetaminophen or ibuprofen, to reduce fever and alleviate discomfort\nTip 3: Apply calamine lotion or cool compresses to soothe itchy skin\n\n⚠️ When to Consult a Doctor\nSign 1: Severe symptoms, such as difficulty breathing, high fever, or severe headache\nSign 2: Complications, such as bacterial infections or pneumonia\nSign 3: You're experiencing symptoms in your eyes, face, or mouth, or if you have a weakened immune system\n\n🌟 Wellness & Prevention\nSuggestion 1: Practice good hygiene, such as frequent handwashing and avoiding close contact with others, to prevent the spread of the virus\nSuggestion 2: Consider getting vaccinated against chickenpox, especially if you're at high risk or have a weakened immune system\nSuggestion 3: Keep your environment clean and disinfected to reduce the risk of transmission\n\nCan you tell me if you've been vaccinated against chickenpox before or if you're experiencing any severe symptoms?",
+        "timestamp": "2025-11-04T12:00:33.849703",
+        "chat_type": "general",
+        "file_id": null
+      }
+    ],
+    "web_user_1762261567979_jma900vha": [
+      {
+        "role": "user",
+        "content": "can you suggest medicines for high fever",
+        "timestamp": "2025-11-04T18:36:39.520877",
+        "chat_type": "general",
+        "file_id": null
+      },
+      {
+        "role": "assistant",
+        "content": "🏥 Fever Management — Medication Guidance\n\n🔍 Understanding Your Concern\nHigh fever, also known as pyrexia, is a common symptom of various infections and illnesses. It's essential to note that fever itself is not a disease, but rather a natural response of the body's immune system to fight off infection.\n\nPoint 1: Explanation of the issue\nFever is usually a sign that the body is fighting off an infection. It can be caused by a variety of factors, including viral or bacterial infections, inflammation, or other medical conditions.\n\nPoint 2: Common related factors\nCommon causes of high fever include:\n- Respiratory infections (such as pneumonia or bronchitis)\n- Urinary tract infections (UTIs)\n- Skin infections (such as cellulitis or abscesses)\n- Gastrointestinal infections (such as food poisoning or gastroenteritis)\n- Inflammatory conditions (such as rheumatoid arthritis or lupus)\n\nPoint 3: Why this matters for health\nHigh fever can lead to complications if left untreated, such as:\n- Dehydration\n- Organ damage\n- Seizures\n- Coma\n\n💡 Practical Recommendations\nWhen managing high fever, it's essential to focus on relieving symptoms and preventing complications. Here are some practical recommendations:\n\nTip 1: Actionable advice\n- Stay hydrated by drinking plenty of fluids, such as water, clear broths, or electrolyte-rich beverages like sports drinks.\n- Use over-the-counter medications like acetaminophen (Tylenol) or ibuprofen (Advil, Motrin) to help reduce fever and relieve pain.\n- Apply cool compresses or take a cool bath to help bring down the fever.\n- Rest and avoid strenuous activities.\n\nTip 2: Simple steps to take\n- Monitor your temperature regularly to ensure it's not getting too high.\n- Take your medication as directed and follow the recommended dosage.\n- Avoid giving aspirin to children under 18 years old, as it can increase the risk of Reye's syndrome.\n\nTip 3: Preventive measures\n- Practice good hygiene by washing your hands frequently, especially during cold and flu season.\n- Get vaccinated against flu and other preventable diseases.\n- Stay up-to-date on recommended vaccinations.\n\n⚠️ When to Consult a Doctor\nIf you experience any of the following, seek medical attention immediately:\n\nSign 1: Important warning signals\n- Fever above 103°F (39.4°C)\n- Fever that lasts for more than 3-4 days\n- Fever accompanied by a headache, stiff neck, or confusion\n- Fever in infants under 3 months old\n\nSign 2: Symptoms that need attention\n- Difficulty breathing or shortness of breath\n- Chest pain or pressure\n- Severe headache or stiff neck\n- Confusion or disorientation\n\nSign 3: Timing for professional help\n- If you're unsure about the cause of your fever or if it's not responding to treatment\n- If you have a weakened immune system or are taking medications that may interact with fever-reducing medications\n- If you have a fever and are experiencing other symptoms like vomiting, diarrhea, or abdominal pain\n\n🌟 Wellness & Prevention\nTo prevent high fever, focus on maintaining a healthy lifestyle:\n\nSuggestion 1: Long-term health habits\n- Get enough sleep (7-9 hours for adults)\n- Exercise regularly (at least 30 minutes a day)\n- Eat a balanced diet rich in fruits, vegetables, and whole grains\n- Stay hydrated by drinking plenty of water\n\nSuggestion 2: Lifestyle improvements\n- Manage stress through relaxation techniques like meditation or deep breathing\n- Avoid close contact with people who are sick\n- Get vaccinated against flu and other preventable diseases\n\nSuggestion 3: Preventive care tips\n- Practice good hygiene by washing your hands frequently\n- Avoid sharing personal items like towels, utensils, or drinking glasses\n- Stay up-to-date on recommended vaccinations\n\nCan you tell me what your fever is like and how long you've been experiencing it?",
+        "timestamp": "2025-11-04T18:36:39.542765",
+        "chat_type": "general",
+        "file_id": null
+      },
+      {
+        "role": "user",
+        "content": "from past 1 week",
+        "timestamp": "2025-11-04T18:38:39.529875",
+        "chat_type": "general",
+        "file_id": null
+      },
+      {
+        "role": "assistant",
+        "content": "🏥 Fever Management — Recent Onset\n\n🔍 Understanding Your Concern\nYou've been experiencing a high fever for the past week, which can be caused by a variety of factors, including viral or bacterial infections, inflammation, or other medical conditions.\n\nPoint 1: Explanation of the issue\nFever is usually a sign that the body is fighting off an infection. In your case, it's essential to consider the following:\n\n- Viral infections like the flu, common cold, or other viral illnesses can cause fever.\n- Bacterial infections like pneumonia, UTIs, or skin infections can also cause fever.\n- Inflammatory conditions like rheumatoid arthritis or lupus can cause fever.\n\nPoint 2: Common related factors\nCommon causes of high fever that can last for a week or more include:\n- Respiratory infections (such as pneumonia or bronchitis)\n- Urinary tract infections (UTIs)\n- Skin infections (such as cellulitis or abscesses)\n- Gastrointestinal infections (such as food poisoning or gastroenteritis)\n- Inflammatory conditions (such as rheumatoid arthritis or lupus)\n\nPoint 3: Why this matters for health\nHigh fever that lasts for an extended period can lead to complications, such as:\n- Dehydration\n- Organ damage\n- Seizures\n- Coma\n\n💡 Practical Recommendations\nGiven your recent onset of fever, it's essential to focus on relieving symptoms and preventing complications. Here are some practical recommendations:\n\nTip 1: Actionable advice\n- Stay hydrated by drinking plenty of fluids, such as water, clear broths, or electrolyte-rich beverages like sports drinks.\n- Use over-the-counter medications like acetaminophen (Tylenol) or ibuprofen (Advil, Motrin) to help reduce fever and relieve pain.\n- Apply cool compresses or take a cool bath to help bring down the fever.\n- Rest and avoid strenuous activities.\n\nTip 2: Simple steps to take\n- Monitor your temperature regularly to ensure it's not getting too high.\n- Take your medication as directed and follow the recommended dosage.\n- Avoid giving aspirin to children under 18 years old, as it can increase the risk of Reye's syndrome.\n\nTip 3: Preventive measures\n- Practice good hygiene by washing your hands frequently, especially during cold and flu season.\n- Get vaccinated against flu and other preventable diseases.\n- Stay up-to-date on recommended vaccinations.\n\n⚠️ When to Consult a Doctor\nGiven the duration of your fever, it's essential to consult a doctor to rule out any underlying conditions that may require medical attention. Seek medical help if you experience any of the following:\n\nSign 1: Important warning signals\n- Fever above 103°F (39.4°C)\n- Fever that lasts for more than 7-10 days\n- Fever accompanied by a headache, stiff neck, or confusion\n- Fever in infants under 3 months old\n\nSign 2: Symptoms that need attention\n- Difficulty breathing or shortness of breath\n- Chest pain or pressure\n- Severe headache or stiff neck\n- Confusion or disorientation\n\nSign 3: Timing for professional help\n- If you're unsure about the cause of your fever or if it's not responding to treatment\n- If you have a weakened immune system or are taking medications that may interact with fever-reducing medications\n- If you have a fever and are experiencing other symptoms like vomiting, diarrhea, or abdominal pain\n\n🌟 Wellness & Prevention\nTo prevent high fever, focus on maintaining a healthy lifestyle:\n\nSuggestion 1: Long-term health habits\n- Get enough sleep (7-9 hours for adults)\n- Exercise regularly (at least 30 minutes a day)\n- Eat a balanced diet rich in fruits, vegetables, and whole grains\n- Stay hydrated by drinking plenty of water\n\nSuggestion 2: Lifestyle improvements\n- Manage stress through relaxation techniques like meditation or deep breathing\n- Avoid close contact with people who are sick\n- Get vaccinated against flu and other preventable diseases\n\nSuggestion 3: Preventive care tips\n- Practice good hygiene by washing your hands frequently\n- Avoid sharing personal items like towels, utensils, or drinking glasses\n- Stay up-to-date on recommended vaccinations\n\nHave you experienced any other symptoms alongside your fever, such as cough, sore throat, or body aches?",
+        "timestamp": "2025-11-04T18:38:39.546036",
+        "chat_type": "general",
+        "file_id": null
+      }
+    ],
+    "web_user_1762261937244_d49l305i8": [
+      {
+        "role": "user",
+        "content": "Mujhe sirdard hai",
+        "timestamp": "2025-11-04T18:42:23.949374",
+        "chat_type": "general",
+        "file_id": null
+      },
+      {
+        "role": "assistant",
+        "content": "🏥 Sirdard (Headache) — General Information\n\n🔍 Understanding Your Concern\nSirdard ek aam samasya hai jo logon mein bahut hi common hai. Yah samasya kai karanon se ho sakti hai, jaise ki tension, vyayam, adhik pani pina, ya koi bhi anya samasya.\n\nPoint 1: Sirdard ke kai prakaar hote hain, jaise ki tension sirdard, vyayam sirdard, ya adhik pani pina ka sirdard.\nPoint 2: Sirdard ke kai related factors hote hain, jaise ki aapke aayu, aapke vyayam kee tarah, ya aapke aahar kee tarah.\nPoint 3: Sirdard se aapke mental aur physical health par bhi prabhav pad sakta hai, isliye isse aapko seriously lekar dekha jaana chahiye.\n\n💡 Practical Recommendations\nTip 1: Aap apne sirdard ko kam karne ke liye apne aahar mein kuch badlav kar sakte hain, jaise ki aap apne aahar mein adhik paani, fresh fruits, aur vegetables shamil kar sakte hain.\nTip 2: Aap apne sirdard ko kam karne ke liye apne vyayam kee tarah mein bhi badlav kar sakte hain, jaise ki aap apne vyayam mein adhik yoga, ya meditation shamil kar sakte hain.\nTip 3: Aap apne sirdard ko kam karne ke liye apne mental health kee tarah mein bhi badlav kar sakte hain, jaise ki aap apne tension ko kam karne ke liye apne stress management kee tarah mein badlav kar sakte hain.\n\n⚠️ When to Consult a Doctor\nSign 1: Agar aapka sirdard bahut zyada ho raha hai, ya aapko koi bhi anya samasya ho rahi hai, to aapko doctor se milna chahiye.\nSign 2: Agar aapka sirdard aapko kisi bhi vyavsayik kaam mein rukawat pahuncha raha hai, to aapko doctor se milna chahiye.\nSign 3: Agar aapka sirdard aapko koi bhi physical samasya ho rahi hai, jaise ki aapko dard ho raha hai, ya aapko koi bhi anya samasya ho rahi hai, to aapko doctor se milna chahiye.\n\n🌟 Wellness & Prevention\nSuggestion 1: Aap apne sirdard ko kam karne ke liye apne aahar mein adhik paani, fresh fruits, aur vegetables shamil kar sakte hain.\nSuggestion 2: Aap apne sirdard ko kam karne ke liye apne vyayam kee tarah mein bhi badlav kar sakte hain, jaise ki aap apne vyayam mein adhik yoga, ya meditation shamil kar sakte hain.\nSuggestion 3: Aap apne sirdard ko kam karne ke liye apne mental health kee tarah mein bhi badlav kar sakte hain, jaise ki aap apne tension ko kam karne ke liye apne stress management kee tarah mein badlav kar sakte hain.\n\n❓ Can you tell me where exactly you're experiencing the pain and how long you've had it?",
+        "timestamp": "2025-11-04T18:42:23.953769",
+        "chat_type": "general",
+        "file_id": null
+      },
+      {
+        "role": "user",
+        "content": "Naaku kallalo noppi mariyu otthidi undi",
+        "timestamp": "2025-11-04T18:45:15.827322",
+        "chat_type": "general",
+        "file_id": null
+      },
+      {
+        "role": "assistant",
+        "content": "🏥 Naaku Kallalo Noppi (Eye Pain) — General Information\n\n🔍 Understanding Your Concern\nNaaku kallalo noppi ek aam samasya hai jo logon mein bahut hi common hai. Yah samasya kai karanon se ho sakti hai, jaise ki kuchh paani ya kuchh anya cheezon ka aakarshan, ya koi bhi anya samasya.\n\nPoint 1: Naaku kallalo noppi ke kai prakaar hote hain, jaise ki kuchh paani ka aakarshan, ya koi bhi anya samasya.\nPoint 2: Naaku kallalo noppi ke kai related factors hote hain, jaise ki aapke aayu, aapke vyayam kee tarah, ya aapke aahar kee tarah.\nPoint 3: Naaku kallalo noppi se aapke vision par bhi prabhav pad sakta hai, isliye isse aapko seriously lekar dekha jaana chahiye.\n\n💡 Practical Recommendations\nTip 1: Aap apne naaku kallalo noppi ko kam karne ke liye apne aahar mein kuch badlav kar sakte hain, jaise ki aap apne aahar mein adhik paani, fresh fruits, aur vegetables shamil kar sakte hain.\nTip 2: Aap apne naaku kallalo noppi ko kam karne ke liye apne vyayam kee tarah mein bhi badlav kar sakte hain, jaise ki aap apne vyayam mein adhik yoga, ya meditation shamil kar sakte hain.\nTip 3: Aap apne naaku kallalo noppi ko kam karne ke liye apne mental health kee tarah mein bhi badlav kar sakte hain, jaise ki aap apne tension ko kam karne ke liye apne stress management kee tarah mein badlav kar sakte hain.\n\n⚠️ When to Consult a Doctor\nSign 1: Agar aapka naaku kallalo noppi bahut zyada ho raha hai, ya aapko koi bhi anya samasya ho rahi hai, to aapko doctor se milna chahiye.\nSign 2: Agar aapka naaku kallalo noppi aapko kisi bhi vyavsayik kaam mein rukawat pahuncha raha hai, to aapko doctor se milna chahiye.\nSign 3: Agar aapka naaku kallalo noppi aapko koi bhi physical samasya ho rahi hai, jaise ki aapko dard ho raha hai, ya aapko koi bhi anya samasya ho rahi hai, to aapko doctor se milna chahiye.\n\n🌟 Wellness & Prevention\nSuggestion 1: Aap apne naaku kallalo noppi ko kam karne ke liye apne aahar mein adhik paani, fresh fruits, aur vegetables shamil kar sakte hain.\nSuggestion 2: Aap apne naaku kallalo noppi ko kam karne ke liye apne vyayam kee tarah mein bhi badlav kar sakte hain, jaise ki aap apne vyayam mein adhik yoga, ya meditation shamil kar sakte hain.\nSuggestion 3: Aap apne naaku kallalo noppi ko kam karne ke liye apne mental health kee tarah mein bhi badlav kar sakte hain, jaise ki aap apne tension ko kam karne ke liye apne stress management kee tarah mein badlav kar sakte hain.\n\n❓ Kya aapka naaku kallalo noppi aapko kisi bhi vyavsayik kaam mein rukawat pahuncha raha hai, ya aapko koi bhi physical samasya ho rahi hai?",
+        "timestamp": "2025-11-04T18:45:15.833353",
+        "chat_type": "general",
+        "file_id": null
+      }
+    ],
+    "web_user_20251107_173524": [
+      {
+        "role": "user",
+        "content": "Hi, how are you today?",
+        "timestamp": "2025-11-07T17:35:24.900478",
+        "chat_type": "voice_chat",
+        "file_id": null
+      },
+      {
+        "role": "assistant",
+        "content": "😊 I'm doing well, thank you for asking. I'm here to assist you with any health-related questions or concerns you may have. How can I help you today?",
+        "timestamp": "2025-11-07T17:35:24.914203",
+        "chat_type": "voice_chat",
+        "file_id": null
+      }
+    ],
+    "web_user_20251107_173535": [
+      {
+        "role": "user",
+        "content": "Obrigado.",
+        "timestamp": "2025-11-07T17:35:35.466486",
+        "chat_type": "voice_chat",
+        "file_id": null
+      },
+      {
+        "role": "assistant",
+        "content": "😊 Você está bem? (You're welcome! You okay?)\n\nSe você está procurando por informações de saúde, estou aqui para ajudar. Qual é o seu problema ou preocupação atual? (If you're looking for health information, I'm here to help. What's your current problem or concern?)\n\n📝 Por favor, forneça mais detalhes sobre o que está acontecendo, e eu farei o meu melhor para ajudar. (Please provide more details about what's happening, and I'll do my best to help.)\n\nCan you tell me what brings you to this conversation today?",
+        "timestamp": "2025-11-07T17:35:35.486161",
+        "chat_type": "voice_chat",
+        "file_id": null
+      }
+    ],
+    "web_user_1762924202579_9ioe54re3": [
+      {
+        "role": "user",
+        "content": "hi how are you doing today",
+        "timestamp": "2025-11-12T10:40:27.076051",
+        "chat_type": "general",
+        "file_id": null
+      },
+      {
+        "role": "assistant",
+        "content": "👋 Hello! I'm doing well, thank you for asking. I'm here to help you with any health-related questions or concerns you may have. How can I assist you today? \n\n🏥 Health Guidance — General Information\n\n🔍 Understanding Your Concern\nSince you haven't mentioned a specific issue, let's start with a general check-in. Are you experiencing any health concerns or symptoms that you'd like to discuss?\n\n💡 Practical Recommendations\nIf you're feeling well, here are a few general tips to maintain your overall health:\n- Stay hydrated by drinking plenty of water throughout the day\n- Engage in regular physical activity, such as walking or light exercise\n- Prioritize a balanced diet with plenty of fruits, vegetables, and whole grains\n\n⚠️ When to Consult a Doctor\nIf you're experiencing any of the following, it's always best to consult with a healthcare professional:\n- Severe or persistent symptoms\n- Uncertainty about your health or a specific condition\n- Concerns about medication or treatment\n\n🌟 Wellness & Prevention\nTo maintain your overall health and well-being, consider the following suggestions:\n- Schedule regular check-ups with your healthcare provider\n- Practice stress-reducing techniques, such as meditation or deep breathing\n- Get enough sleep each night to help your body recover and recharge\n\nCan you tell me what brings you to our conversation today, or if there's anything specific you'd like to discuss?",
+        "timestamp": "2025-11-12T10:40:27.090621",
+        "chat_type": "general",
+        "file_id": null
+      }
+    ],
+    "web_user_1762936503985_dfulntkfg": [
+      {
+        "role": "user",
+        "content": "hi i am srikanth",
+        "timestamp": "2025-11-12T14:05:14.657677",
+        "chat_type": "general",
+        "file_id": null
+      },
+      {
+        "role": "assistant",
+        "content": "⚠️ AI service unavailable: Failed to initialize Groq client. Please check your API key and try again.",
+        "timestamp": "2025-11-12T14:05:14.663751",
+        "chat_type": "general",
+        "file_id": null
+      }
+    ],
+    "web_user_1762940565650_1sx8damgt": [
+      {
+        "role": "user",
+        "content": "hii",
+        "timestamp": "2025-11-12T15:12:50.922889",
+        "chat_type": "general",
+        "file_id": null
+      },
+      {
+        "role": "assistant",
+        "content": "🏥 Health Guidance — General Information\n\nI'm here to help you with your healthcare concerns. However, I want to make sure I understand what's on your mind. Could you please provide more details about what's bothering you or what you'd like to know? Are you experiencing any symptoms, or do you have a specific health-related question?",
+        "timestamp": "2025-11-12T15:12:50.931055",
+        "chat_type": "general",
+        "file_id": null
+      }
+    ],
+    "web_user_20251112_151334": [
+      {
+        "role": "user",
+        "content": "I am Shriekant.",
+        "timestamp": "2025-11-12T15:13:34.762261",
+        "chat_type": "voice_chat",
+        "file_id": null
+      },
+      {
+        "role": "assistant",
+        "content": "👋 Hello Shriekant, it's nice to meet you. I'm Dhanush, your compassionate AI healthcare assistant. How can I assist you today? Are you experiencing any health concerns or would you like some general health information?",
+        "timestamp": "2025-11-12T15:13:34.767790",
+        "chat_type": "voice_chat",
+        "file_id": null
+      }
+    ],
+    "web_user_20251112_151346": [
+      {
+        "role": "user",
+        "content": "Okay, I have a viewer, what can I do?",
+        "timestamp": "2025-11-12T15:13:46.639115",
+        "chat_type": "voice_chat",
+        "file_id": null
+      },
+      {
+        "role": "assistant",
+        "content": "📺 Viewer Concerns — Possible Solutions & Guidance\n\n🔍 Possible General Causes\nYour viewer might be experiencing eye strain, fatigue, or discomfort due to prolonged screen time, poor lighting, or an uncomfortable viewing position.\n\n💡 Self-Care Recommendations\nTip 1: Encourage your viewer to take regular breaks (every 20 minutes) to stretch, move around, and rest their eyes.\nTip 2: Suggest adjusting the screen brightness, contrast, and color temperature to a comfortable level.\nTip 3: Recommend maintaining a comfortable viewing distance and angle to reduce eye strain.\n\n⚠️ When to Seek Medical Attention\nWarning 1: If your viewer experiences persistent eye pain, blurred vision, or sensitivity to light.\nWarning 2: If they notice a sudden change in their vision or experience double vision.\nWarning 3: If they have a pre-existing eye condition or are experiencing discomfort that worsens over time.\n\n🌟 Prevention & Lifestyle\nSuggestion 1: Encourage your viewer to prioritize a healthy lifestyle, including regular exercise, balanced diet, and sufficient sleep.\nSuggestion 2: Suggest incorporating eye exercises and stretches into their daily routine.\nSuggestion 3: Recommend scheduling regular eye exams to monitor their eye health.\n\nRemember, it's essential for your viewer to consult a healthcare professional for proper diagnosis and advice.",
+        "timestamp": "2025-11-12T15:13:46.649463",
+        "chat_type": "voice_chat",
+        "file_id": null
+      }
+    ],
+    "web_user_20251112_151352": [
+      {
+        "role": "user",
+        "content": "fever",
+        "timestamp": "2025-11-12T15:13:53.136881",
+        "chat_type": "voice_chat",
+        "file_id": null
+      },
+      {
+        "role": "assistant",
+        "content": "🤒 Fever — Understanding and Guidance\n\n🔍 Possible General Causes\nFever can be caused by a variety of factors, including viral infections, bacterial infections, inflammation, and exposure to extreme temperatures. Some common causes of fever include:\n- Common cold or flu\n- Urinary tract infections (UTIs)\n- Pneumonia or bronchitis\n- Sepsis or blood infections\n- Medication side effects\n\n💡 Self-Care Recommendations\nIf you're experiencing a fever, here are some tips to help manage your symptoms:\n- Stay hydrated by drinking plenty of fluids, such as water, clear broths, or electrolyte-rich beverages like sports drinks\n- Use over-the-counter medications like acetaminophen (Tylenol) or ibuprofen (Advil, Motrin) to help reduce fever and relieve headaches\n- Rest and avoid strenuous activities to help your body recover\n- Use a cool compress or take a cool bath to help lower your body temperature\n\n⚠️ When to Seek Medical Attention\nIt's essential to seek medical attention if you experience any of the following:\n- Fever above 103°F (39.4°C)\n- Fever that lasts for more than 3-4 days\n- Fever accompanied by severe headache, stiff neck, or confusion\n- Fever with a rash or other unusual symptoms\n- Fever in infants under 3 months old\n\n🌟 Prevention & Lifestyle\nTo prevent fevers, consider the following:\n- Get vaccinated against flu and other infectious diseases\n- Practice good hygiene, such as washing your hands frequently and avoiding close contact with people who are sick\n- Stay physically active and maintain a healthy lifestyle to boost your immune system\n- Manage stress through techniques like meditation or deep breathing exercises\n\nCan you tell me how high your fever is, and have you noticed any other symptoms?",
+        "timestamp": "2025-11-12T15:13:53.139390",
+        "chat_type": "voice_chat",
+        "file_id": null
+      }
+    ],
+    "web_user_20251112_151404": [
+      {
+        "role": "user",
+        "content": "Can you suggest medicines?",
+        "timestamp": "2025-11-12T15:14:05.099283",
+        "chat_type": "voice_chat",
+        "file_id": null
+      }
+    ]
+  },
+  "conversation_files": {
+    "string": "string"
+  },
+  "last_updated": "2025-11-12T15:14:05.099283"
+}

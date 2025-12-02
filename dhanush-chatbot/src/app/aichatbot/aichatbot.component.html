@@ -1,0 +1,179 @@
+<div class="chat-layout">
+  <!-- History Sidebar -->
+  <div class="history-sidebar" [ngClass]="{'show': showHistory}">
+    <div class="history-header">
+      <h5 class="mb-0">Chat History</h5>
+      <button class="btn btn-sm btn-light" (click)="toggleHistory()" title="Close History">
+        <span class="material-symbols-outlined">close</span>
+      </button>
+    </div>
+    
+    <div class="history-actions">
+      <button class="btn btn-primary btn-sm w-100" (click)="startNewChat()">
+        <span class="material-symbols-outlined">add</span> New Chat
+      </button>
+    </div>
+
+    <div class="history-list">
+      <div *ngIf="loadingHistory" class="text-center p-3">
+        <div class="spinner-border spinner-border-sm" role="status"></div>
+        <div class="small mt-2">Loading history...</div>
+      </div>
+
+      <div *ngIf="!loadingHistory && conversationList.length === 0" class="text-center p-3 text-muted">
+        <span class="material-symbols-outlined" style="font-size: 48px;">chat_bubble_outline</span>
+        <div class="small mt-2">No conversations yet</div>
+        <div class="small mt-1" style="font-size: 0.75rem;">Start chatting to see history here!</div>
+      </div>
+
+      <div *ngFor="let conv of conversationList" 
+           class="history-item" 
+           [ngClass]="{'active': conv.conversation_id === conversationId}">
+        <div class="history-item-content" (click)="loadConversation(conv.conversation_id)">
+          <div class="history-item-title">{{ conv.title }}</div>
+          <!-- Preview removed - only showing title -->
+          <div class="history-item-meta">
+            <span class="history-item-date">{{ conv.date }}</span>
+            <span class="history-item-count">{{ conv.message_count }} messages</span>
+          </div>
+        </div>
+        <button class="delete-btn" 
+                (click)="deleteConversation(conv.conversation_id, $event)"
+                title="Delete conversation">
+          <span class="material-symbols-outlined">delete</span>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Main Chat Area -->
+  <div class="chat-card">
+    <!-- Header -->
+    <div class="d-flex align-items-center p-3 border-bottom">
+      <button class="btn btn-light btn-sm me-2" (click)="toggleHistory()" title="Show History">
+        <span class="material-symbols-outlined">history</span>
+      </button>
+      <img src="assets/dhanushailogo1.PNG" alt="DhanushBot Logo" class="logo-img me-2" onerror="this.style.display='none'">
+      <h3 class="mb-0">DhanushBot</h3>
+      <div class="ms-auto d-flex align-items-center gap-2">
+        <!-- Voice Mode Toggle -->
+        <button class="btn btn-sm" 
+                [ngClass]="voiceStreamingMode ? 'btn-primary' : 'btn-outline-primary'"
+                (click)="voiceStreamingMode = !voiceStreamingMode"
+                title="Toggle Voice Streaming Mode">
+          <span class="material-symbols-outlined">{{ voiceStreamingMode ? 'record_voice_over' : 'chat' }}</span>
+          {{ voiceStreamingMode ? 'Voice Mode' : 'Text Mode' }}
+        </button>
+        <span class="badge" [ngClass]="backendConnected ? 'bg-success' : 'bg-danger'">
+          {{ backendConnected ? 'Connected' : 'Disconnected' }}
+        </span>
+      </div>
+    </div>
+
+  <!-- Voice Streaming Component -->
+  <div *ngIf="voiceStreamingMode">
+    <app-simple-voice-chat></app-simple-voice-chat>
+  </div>
+
+  <!-- Traditional Chat Interface -->
+  <div *ngIf="!voiceStreamingMode" class="chat-container">
+    <!-- Chat messages -->
+    <div #chatBox class="chat-box p-4">
+      <div *ngFor="let msg of messages" class="chat-message" [ngClass]="msg.from">
+        <div class="chat-icon">
+          <ng-container *ngIf="msg.from === 'user'; else botLogo">
+            <img src="https://preclinic.dreamstechnologies.com/html/template/assets/img/users/user-01.jpg" 
+                 alt="User" 
+                 class="chat-user-logo"
+                 onerror="this.src='data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMzIiIGhlaWdodD0iMzIiIHZpZXdCb3g9IjAgMCAzMiAzMiIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4KPGNpcmNsZSBjeD0iMTYiIGN5PSIxNiIgcj0iMTYiIGZpbGw9IiM2Yzc1N2QiLz4KPHN2ZyB3aWR0aD0iMTYiIGhlaWdodD0iMTYiIHZpZXdCb3g9IjAgMCAxNiAxNiIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4KPHBhdGggZD0iTTggOEE0IDQgMCAxIDAgOCAwQTQgNCAwIDAgMCA4IDhaTTggMTBDNS43OSAxMCA0IDExLjc5IDQgMTRWMTZIMTJWMTRDMTIgMTEuNzkgMTAuMjEgMTAgOCAxMFoiIGZpbGw9IndoaXRlIi8+Cjwvc3ZnPgo8L3N2Zz4K'">
+          </ng-container>
+          <ng-template #botLogo>
+            <img src="assets/dhanushailogo1.PNG" alt="DhanushBot" class="chat-bot-logo" onerror="this.style.display='none'">
+          </ng-template>
+        </div>
+
+        <div class="message-content-wrapper">
+          <!-- Text message -->
+          <div class="message-content" 
+               *ngIf="msg.type !== 'file'"
+               [ngClass]="{'thinking': msg.isThinking, 'streaming': msg.isStreaming}">
+            <span [innerHTML]="formatMessage(msg.text)"></span>
+          </div>
+
+          <!-- File card -->
+          <div class="message-content file-card" *ngIf="msg.type === 'file'">
+            <strong>📄 {{ msg.filename }}</strong>
+            <div *ngIf="msg.question" class="mt-1">❓ {{ msg.question }}</div>
+          </div>
+
+          <div class="message-label">
+            {{ msg.from === 'user' ? 'You' : 'DhanushBot' }}
+          </div>
+        </div>
+      </div>
+
+      <!-- Loading -->
+      <div *ngIf="isSending" class="chat-message bot loading-message">
+        <div class="chat-icon">
+          <img src="assets/dhanushailogo1.PNG" alt="DhanushBot" class="chat-bot-logo" onerror="this.style.display='none'">
+        </div>
+        <div class="message-content-wrapper">
+          <div class="message-content typing-dots">
+            <span></span><span></span><span></span>
+          </div>
+          <div class="message-label">DhanushBot</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Upload area -->
+    <div *ngIf="fileModeActive" class="upload-status-bar">
+      <div class="upload-info">
+        <span *ngIf="uploading" class="text-muted">📤 Uploading file...</span>
+        <span *ngIf="!uploading && uploadedFile" class="text-success">✅ {{ uploadedFile.name }} uploaded</span>
+      </div>
+
+      <div *ngIf="!uploading && uploadedFile" class="upload-actions ms-3">
+        <select class="form-select form-select-sm" (change)="onFileAction($event)">
+          <option value="">Select Action</option>
+          <option value="analyze">Analyze</option>
+          <option value="search">Search</option>
+          <option value="summarize">Summarize</option>
+        </select>
+      </div>
+    </div>
+
+    <!-- Input area -->
+    <div class="floating-action-bar">
+      <div class="input-group">
+        <textarea rows="1" [(ngModel)]="userInput" placeholder="Ask anything..." 
+                  (keydown)="onKeyDown($event)"
+                  (input)="onTextareaInput($event)"
+                  [disabled]="isSending"></textarea>
+        <div class="quick-actions">
+          <button class="btn btn-light" (click)="toggleVoiceChat()" 
+                  [ngClass]="{'btn-danger': continuousConversationMode, 'btn-light': !continuousConversationMode}"
+                  [title]="continuousConversationMode ? 'Stop Conversation' : 'Start Voice Conversation'">
+            <span class="material-symbols-outlined">{{ continuousConversationMode ? 'stop_circle' : 'mic' }}</span>
+          </button>
+          <input type="file" #fileInput style="display: none;" 
+                 (change)="onFileSelect($event)" 
+                 accept=".pdf,.doc,.docx,.txt,.jpg,.jpeg,.png" />
+          <button class="btn btn-light" (click)="fileInput.click()" title="Upload File">
+            <span class="material-symbols-outlined">attach_file</span>
+          </button>
+          <button class="btn btn-light" (click)="getHealthTips()" title="Get Health Tips">
+            <span class="material-symbols-outlined">medical_services</span>  
+          </button>
+          <button class="btn btn-light" (click)="testTextToSpeech()" title="Test Text-to-Speech">
+            <span class="material-symbols-outlined">volume_up</span>
+          </button>
+        </div>
+      </div>
+      <button class="btn send-button" (click)="sendMessage()" [disabled]="isSending" title="Send Message">
+        <span class="material-symbols-outlined">send</span>
+      </button>
+    </div>
+  </div> <!-- End Traditional Chat Interface -->
+  </div> <!-- End Main Chat Area -->
+</div> <!-- End Chat Layout -->

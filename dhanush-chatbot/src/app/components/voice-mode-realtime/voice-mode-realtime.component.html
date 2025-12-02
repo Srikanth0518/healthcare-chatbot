@@ -1,0 +1,92 @@
+<div class="voice-mode-container">
+  <!-- Header -->
+  <div class="voice-header">
+    <h2>⚡ Ultra-Fast Voice Mode</h2>
+    <p class="subtitle">Powered by GPT-4o Realtime API</p>
+    
+    <!-- Language Toggle -->
+    <div class="language-toggle">
+      <button 
+        [class.active]="currentLanguage === 'en'"
+        (click)="setLanguage('en')">
+        English
+      </button>
+      <button 
+        [class.active]="currentLanguage === 'hi'"
+        (click)="setLanguage('hi')">
+        हिंदी
+      </button>
+    </div>
+  </div>
+
+  <!-- Conversation Area -->
+  <div class="conversation-area" [class.empty]="showEmptyState">
+    <!-- Empty State -->
+    <div *ngIf="showEmptyState" class="empty-state">
+      <div class="empty-icon">⚡</div>
+      <h3>Ultra-Fast Voice Conversations</h3>
+      <p>Experience sub-second response times with GPT-4o Realtime API</p>
+      <div class="features">
+        <div class="feature">
+          <span class="icon">🚀</span>
+          <span>10x Faster</span>
+        </div>
+        <div class="feature">
+          <span class="icon">🎯</span>
+          <span>Real-time Streaming</span>
+        </div>
+        <div class="feature">
+          <span class="icon">💬</span>
+          <span>Natural Interruptions</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Messages -->
+    <div *ngIf="!showEmptyState" class="messages">
+      <div *ngFor="let message of conversationHistory" 
+           class="message"
+           [class.user]="message.role === 'user'"
+           [class.assistant]="message.role === 'assistant'"
+           [class.streaming]="message.stream">
+        <div class="message-content">
+          <div class="avatar">
+            {{ message.role === 'user' ? '👤' : '🤖' }}
+          </div>
+          <div class="text">{{ message.text }}</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Voice Control -->
+  <div class="voice-control">
+    <!-- Status -->
+    <div class="status" [class]="statusClass">
+      <div class="status-icon" [class.active]="waveformActive">
+        <div class="pulse"></div>
+        <div class="pulse-ring"></div>
+      </div>
+      <p class="status-text">{{ statusText }}</p>
+    </div>
+
+    <!-- Main Button -->
+    <button 
+      class="voice-button"
+      [class.active]="conversationActive"
+      [class.processing]="isProcessing"
+      (click)="toggleConversation()">
+      <span class="button-icon">
+        {{ conversationActive ? '⏹️' : '🎤' }}
+      </span>
+      <span class="button-text">
+        {{ conversationActive ? 'Stop' : 'Start Conversation' }}
+      </span>
+    </button>
+
+    <!-- Info -->
+    <div class="info">
+      <p class="latency-info">⚡ Sub-second response time</p>
+    </div>
+  </div>
+</div>

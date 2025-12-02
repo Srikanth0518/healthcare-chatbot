@@ -1,0 +1,26 @@
+{
+  "admin": {
+    "user_id": "admin_001",
+    "username": "admin",
+    "password": "admin123",
+    "role": "admin",
+    "full_name": "System Administrator",
+    "email": "admin@dhanush.ai"
+  },
+  "staff": {
+    "user_id": "staff_001",
+    "username": "staff",
+    "password": "staff123",
+    "role": "staff",
+    "full_name": "Healthcare Staff",
+    "email": "staff@dhanush.ai"
+  },
+  "patient": {
+    "user_id": "patient_001",
+    "username": "patient",
+    "password": "patient123",
+    "role": "patient",
+    "full_name": "John Doe",
+    "email": "patient@example.com"
+  }
+}

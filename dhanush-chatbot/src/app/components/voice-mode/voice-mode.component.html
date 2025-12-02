@@ -1,0 +1,82 @@
+<div class="voice-mode-container">
+  <!-- Header -->
+  <div class="header">
+    <h1>⚡ Healthcare Voice Assistant</h1>
+    <p class="subtitle">Powered by GPT-4o Realtime API - Ultra-Fast Responses</p>
+    <div class="language-toggle">
+      <button 
+        [class.active]="currentLanguage === 'en'"
+        (click)="setLanguage('en')">
+        🇺🇸 English
+      </button>
+      <button 
+        [class.active]="currentLanguage === 'hi'"
+        (click)="setLanguage('hi')">
+        🇮🇳 Hindi
+      </button>
+    </div>
+  </div>
+
+  <!-- Conversation Area -->
+  <div class="conversation-area">
+    <!-- Empty State -->
+    <div class="empty-state" *ngIf="showEmptyState">
+      <div class="empty-state-icon">🎤</div>
+      <div class="empty-state-text">Tap the microphone to start a voice conversation</div>
+      <div class="suggestions">
+        <div class="suggestion-chip" (click)="onSuggestionClick('I have a headache')">
+          I have a headache
+        </div>
+        <div class="suggestion-chip" (click)="onSuggestionClick('What are healthy foods?')">
+          What are healthy foods?
+        </div>
+        <div class="suggestion-chip" (click)="onSuggestionClick('How to reduce stress?')">
+          How to reduce stress?
+        </div>
+      </div>
+    </div>
+
+    <!-- Messages -->
+    <div class="message" 
+         *ngFor="let message of conversationHistory" 
+         [ngClass]="message.role">
+      <div class="avatar">
+        {{ message.role === 'user' ? '👤' : '🤖' }}
+      </div>
+      <div class="message-content" [ngClass]="{'streaming': message.stream}">
+        {{ message.text }}
+      </div>
+    </div>
+  </div>
+
+  <!-- Voice Control -->
+  <div class="voice-control">
+    <!-- Waveform -->
+    <div class="waveform" [ngClass]="{'active': waveformActive}">
+      <div class="waveform-bar"></div>
+      <div class="waveform-bar"></div>
+      <div class="waveform-bar"></div>
+      <div class="waveform-bar"></div>
+      <div class="waveform-bar"></div>
+    </div>
+
+    <!-- Voice Button -->
+    <button 
+      class="voice-button" 
+      [ngClass]="{
+        'listening': conversationActive,
+        'processing': isProcessing
+      }"
+      (click)="toggleConversation()">
+      {{ conversationActive ? '⏹️' : '🎤' }}
+    </button>
+
+    <!-- Status Text -->
+    <div class="status-text" [ngClass]="statusClass">
+      {{ statusText }}
+    </div>
+
+    <!-- Transcript Preview (placeholder for future use) -->
+    <div class="transcript-preview"></div>
+  </div>
+</div>
